@@ -1,0 +1,21 @@
+supplier,region,financial_score,single_source,lead_time_days,geo_risk,news,delay_rate,anomalies,sentiment,risk,level,action
+Supplier-16,Vietnam,0.36,1,36,0.45,Factory strike halts production,0.1975,0,-0.128,0.66,High,qualify a backup supplier; review credit terms / prepay less; hold buffer stock / diversify region
+Supplier-01,India,0.5,1,50,0.35,Faces minor logistics delays,0.21733333333333335,2,0.0,0.613,High,qualify a backup supplier; investigate delivery disruptions
+Supplier-08,Vietnam,0.25,0,41,0.45,Port closure disrupts shipments,0.2808333333333333,2,0.0,0.602,High,review credit terms / prepay less; hold buffer stock / diversify region; investigate delivery disruptions
+Supplier-12,Mexico,0.48,1,47,0.4,Mixed outlook for sector,0.17908333333333334,0,0.0,0.594,High,qualify a backup supplier
+Supplier-18,India,0.24,0,12,0.35,Factory strike halts production,0.25875,0,-0.128,0.575,High,review credit terms / prepay less
+Supplier-06,Mexico,0.38,0,48,0.4,Bankruptcy fears grow,0.25016666666666665,1,-0.4215,0.564,High,review credit terms / prepay less; monitor negative news
+Supplier-19,Mexico,0.32,0,18,0.4,Bankruptcy fears grow,0.23016666666666666,1,-0.4215,0.562,High,review credit terms / prepay less; monitor negative news
+Supplier-07,India,0.64,0,47,0.35,Faces minor logistics delays,0.27116666666666667,4,0.0,0.476,Medium,investigate delivery disruptions
+Supplier-05,Germany,0.55,0,48,0.15,Mixed outlook for sector,0.15691666666666668,0,0.0,0.357,Medium,no action needed
+Supplier-15,Vietnam,0.82,1,32,0.45,Wins quality award,0.05533333333333334,0,0.802,0.349,Medium,qualify a backup supplier; hold buffer stock / diversify region
+Supplier-17,USA,0.57,0,7,0.1,Mixed outlook for sector,0.13516666666666666,0,0.0,0.323,Medium,no action needed
+Supplier-13,Vietnam,0.98,1,35,0.45,Record quarterly profit and expansion,0.023083333333333334,0,0.4404,0.308,Medium,qualify a backup supplier; hold buffer stock / diversify region
+Supplier-02,Vietnam,0.94,1,15,0.45,Wins quality award,0.04016666666666666,1,0.802,0.306,Medium,qualify a backup supplier; hold buffer stock / diversify region
+Supplier-20,Germany,0.75,0,11,0.15,Record quarterly profit and expansion,0.16133333333333333,2,0.4404,0.278,Low,investigate delivery disruptions
+Supplier-10,India,0.71,0,43,0.35,Wins quality award,0.11191666666666666,0,0.802,0.257,Low,no action needed
+Supplier-04,Germany,0.86,0,5,0.15,Record quarterly profit and expansion,0.10525000000000001,2,0.4404,0.201,Low,investigate delivery disruptions
+Supplier-09,China,0.86,0,30,0.5,Wins quality award,0.0535,0,0.802,0.197,Low,hold buffer stock / diversify region
+Supplier-03,USA,0.72,0,49,0.1,Wins quality award,0.10166666666666667,0,0.802,0.195,Low,no action needed
+Supplier-14,Vietnam,0.91,0,30,0.45,Wins quality award,0.03875,0,0.802,0.162,Low,hold buffer stock / diversify region
+Supplier-11,USA,0.81,0,20,0.1,Wins quality award,0.06991666666666667,0,0.802,0.145,Low,no action needed
